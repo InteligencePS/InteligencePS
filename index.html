@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>PS Inteligente</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      color: #172033;
+    }
+
+    header {
+      background: #102a43;
+      color: white;
+      padding: 32px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 24px;
+    }
+
+    .pesquisa {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 14px;
+      margin-bottom: 24px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+
+    .grade {
+      display: grid;
+      grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+      );
+      gap: 16px;
+    }
+
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+      text-decoration: none;
+      color: #172033;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #0f766e;
+      font-size: 20px;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 24px;
+      text-align: center;
+      color: #64748b;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>PS Inteligente</h1>
+    <p>Guia prático para atendimento no Pronto-Socorro</p>
+  </header>
+
+  <main>
+    <input
+      class="pesquisa"
+      type="search"
+      placeholder="Pesquisar protocolo, doença ou medicamento..."
+    >
+
+    <section class="grade">
+      <a class="card" href="#">
+        <h2>🚑 Protocolos</h2>
+        <p>Sepse, AVC, dor torácica, síncope e choque.</p>
+      </a>
+
+      <a class="card" href="#">
+        <h2>💊 Prescrições</h2>
+        <p>Modelos de prescrição para situações frequentes.</p>
+      </a>
+
+      <a class="card" href="#">
+        <h2>📊 Escores</h2>
+        <p>NEWS2, CURB-65, HEART, Wells e outros.</p>
+      </a>
+
+      <a class="card" href="#">
+        <h2>💉 Medicamentos</h2>
+        <p>Doses, diluições e velocidades de infusão.</p>
+      </a>
+
+      <a class="card" href="#">
+        <h2>🫁 POCUS</h2>
+        <p>RUSH, BLUE, E-FAST e avaliações direcionadas.</p>
+      </a>
+
+      <a class="card" href="#">
+        <h2>📄 Modelos</h2>
+        <p>Evolução, internação, transferência e alta.</p>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    Material de apoio. As condutas devem ser individualizadas.
+  </footer>
+</body>
+</html>
